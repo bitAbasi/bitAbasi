@@ -85,12 +85,6 @@ My primary area of interest is Cyber Security. I'm currently expanding my knowle
 
 ---
 
-## 🧠 Areas of Interest
-
-`Cyber Security` `Python` `C++` `Linux` `Networking` `Ethical Hacking` `Computer Science` `Physics`
-
----
-
 ## ⚡ Philosophy
 
 <p align="center">
